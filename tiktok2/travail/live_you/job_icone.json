@@ -1,0 +1,6 @@
+{"src": "travail/live_you/c/icone.mp4", "out": "out/live/2026-12-01/you_icone_ikone.mp4", "words": "travail/live_you/c/icone.words.json",
+ "segments": [[18.3, 34.0], [37.6, 49.0], [55.8, 59.3], [70.8, 103.0], [107.6, 109.6], [114.1, 116.8], [129.2, 135.6], [138.5, 159.5]],
+ "title": "YOU CROIT AVOIR PACK|UNE ICÔNE",
+ "zooms": [[72.0, 90.0], [133.3, 145.0]],
+ "drop_ranges": [[135.6, 138.5]],
+ "fixes": {"samy": "Sami", "oricone": "hors icône", "iconé": "Ikoné", "icon": "Ikoné", "lise": "lise"}}
